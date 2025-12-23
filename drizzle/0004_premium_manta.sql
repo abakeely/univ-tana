@@ -1,0 +1,1 @@
+ALTER TABLE `formations` MODIFY COLUMN `duration` varchar(255);
